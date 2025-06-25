@@ -5,6 +5,10 @@
   font-family: Arial, sans-serif;
   
 }
+html, body {
+      height: 100%;
+      overflow-x: hidden;
+    }
 body{
   background-color: #ecdbdb;
 }
